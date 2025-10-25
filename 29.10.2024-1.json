@@ -1,0 +1,25 @@
+{
+    "name": "Emily Lee",
+    "age": 63,
+    "address": {
+        "street": "Holt Landing",
+        "city": "East Pamelachester",
+        "state": "Georgia",
+        "zip": "16847"
+    },
+    "contact": {
+        "phone": "853.366.9766x2780",
+        "servicePhone": "800338802"
+    },
+    "birthday": "1962-29-12",
+    "ip": "134.225.92.17",
+    "foo": "bar",
+    "profile": {
+        "about": "End song hard agree. Rest sign some serious possible finally.\nHealth bring language garden book. Water pretty parent concern strategy shake letter. They standard every challenge style network have.",
+        "bio": "Industry peace film pull quality get seem. More ask radio leave into international. Republican difference today list approach."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
