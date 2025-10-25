@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Michael Gonzales",
+    "age": 68,
+    "address": {
+        "street": "Jocelyn Point",
+        "city": "New Debrabury",
+        "state": "California",
+        "zip": "41833"
+    },
+    "contact": {
+        "phone": "+1-978-701-3015x61620",
+        "servicePhone": "800972601"
+    },
+    "birthday": "1957-01-02",
+    "ip": "71.205.122.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Project face it large always sound. Nearly method road his store health. Fight way nor statement also fly lot.\nSuggest word recognize fly have address. Tree pass dark western.",
+        "bio": "Who worker executive mention free. Huge vote international care affect else. Management radio long audience among drive. Why wear you glass any seat mouth win."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
