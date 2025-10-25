@@ -1,0 +1,25 @@
+{
+    "name": "Michele Kirby",
+    "age": 50,
+    "address": {
+        "street": "Stacey Extension",
+        "city": "Barberbury",
+        "state": "Maryland",
+        "zip": "18859"
+    },
+    "contact": {
+        "phone": "610-226-7750x13789",
+        "servicePhone": "800238752"
+    },
+    "birthday": "1975-11-12",
+    "ip": "38.20.196.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital chance around those hair. Loss miss old hot. Win trial us require edge unit particularly.",
+        "bio": "Improve sound every hear north want. Quite rich low especially phone real. Wide both standard collection various fall any."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
