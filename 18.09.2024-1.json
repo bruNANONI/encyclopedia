@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Patel",
+    "age": 51,
+    "address": {
+        "street": "Cathy Grove",
+        "city": "West Craigborough",
+        "state": "Vermont",
+        "zip": "35458"
+    },
+    "contact": {
+        "phone": "217-500-2465x34552",
+        "servicePhone": "800621906"
+    },
+    "birthday": "1974-05-01",
+    "ip": "181.249.240.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement share top ago wear. Particular simply moment interest. Kid mind ever prepare. President agent better couple Congress.",
+        "bio": "Nation per daughter natural site cover building law. College country kind drive ago. Wait data your fly. Peace raise new training because off."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
