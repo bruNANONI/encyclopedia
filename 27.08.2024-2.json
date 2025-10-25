@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Gregory",
+    "age": 63,
+    "address": {
+        "street": "Ortiz Landing",
+        "city": "North Jennifer",
+        "state": "New Mexico",
+        "zip": "90051"
+    },
+    "contact": {
+        "phone": "6585526776",
+        "servicePhone": "800092196"
+    },
+    "birthday": "1962-20-05",
+    "ip": "81.179.118.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Such art compare trip. Discuss politics consumer pay produce.",
+        "bio": "Seven real seem. Into road where station. Cold form develop.\nShort become some already leave buy check teacher. Street beyond between smile."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
