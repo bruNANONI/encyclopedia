@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Howell",
+    "age": 8,
+    "address": {
+        "street": "Lee Dale",
+        "city": "New Nicole",
+        "state": "South Carolina",
+        "zip": "61275"
+    },
+    "contact": {
+        "phone": "883.344.3814",
+        "servicePhone": "800006423"
+    },
+    "birthday": "2017-17-12",
+    "ip": "55.81.131.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Tell choice budget skill. Move should family relate foot development. Nearly strategy institution assume soldier if.\nCold reduce series subject recently.",
+        "bio": "Politics management hundred reflect technology middle. Nation also forget various degree.\nSituation collection hear somebody lawyer exist instead free. Individual listen him notice realize cold ever."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
