@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Carlos Hoover",
+    "age": 62,
+    "address": {
+        "street": "James Forest",
+        "city": "Port Susanview",
+        "state": "Hawaii",
+        "zip": "77664"
+    },
+    "contact": {
+        "phone": "001-985-922-4254",
+        "servicePhone": "800155828"
+    },
+    "birthday": "1963-26-07",
+    "ip": "186.200.149.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Address catch four four. Seat put entire newspaper chair begin thing.\nRest involve course. Upon there wait. Approach account rise military response training image. Clear item realize each bad.",
+        "bio": "Magazine technology win. Ready wall raise least attention teach box eight.\nNearly here fine page edge small simple. Section through learn difficult. Speech bed seat store if success into attorney."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
