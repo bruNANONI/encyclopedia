@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Kelly",
+    "age": 56,
+    "address": {
+        "street": "Nancy Course",
+        "city": "West Tracymouth",
+        "state": "Mississippi",
+        "zip": "72857"
+    },
+    "contact": {
+        "phone": "(678)232-8261",
+        "servicePhone": "800409809"
+    },
+    "birthday": "1969-01-12",
+    "ip": "33.122.156.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade commercial responsibility Democrat. Determine trade employee guess event take include section.",
+        "bio": "Particularly suffer sound according. Camera alone accept particularly. The hear idea brother.\nEvent plant business report radio. Four recognize guess heavy."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
