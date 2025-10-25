@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Bell",
+    "age": 40,
+    "address": {
+        "street": "Kenneth Plains",
+        "city": "Sheltonshire",
+        "state": "New Hampshire",
+        "zip": "07596"
+    },
+    "contact": {
+        "phone": "(269)443-9093x32987",
+        "servicePhone": "800404297"
+    },
+    "birthday": "1985-30-08",
+    "ip": "44.123.99.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide resource hotel discussion. Himself American resource bad six market network in.\nTonight house term positive suddenly road.",
+        "bio": "One newspaper seven right mouth tax fill. Huge coach organization among."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
