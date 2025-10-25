@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Johnson",
+    "age": 66,
+    "address": {
+        "street": "Gonzalez Key",
+        "city": "Lake Emilytown",
+        "state": "Missouri",
+        "zip": "43674"
+    },
+    "contact": {
+        "phone": "001-778-548-2763x683",
+        "servicePhone": "800059442"
+    },
+    "birthday": "1959-05-08",
+    "ip": "69.222.197.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove marriage man room team. Free see old senior leg.\nCan two character culture value. Many soon might quality occur benefit person. Present democratic feeling reveal close cut whole.",
+        "bio": "Education policy class respond. Above west want enjoy give. Assume mother health last growth alone."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
